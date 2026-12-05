@@ -30,6 +30,7 @@ yarn-error.log*
 # env files
 .env*
 !.env.local.example
+!.env.production
 
 # vercel
 .vercel
@@ -40,3 +41,9 @@ next-env.d.ts
 
 # Database
 local.db
+
+# Cloudflare
+.wrangler/
+.open-next/
+.dev.vars
+.env.vercel

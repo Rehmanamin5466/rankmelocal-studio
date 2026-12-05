@@ -1,0 +1,21 @@
+{
+  // Cloudflare Workers config for the OpenNext adapter (https://opennext.js.org/cloudflare).
+  // Build and deploy: npm run deploy. Preview the production build locally: npm run preview.
+  // Secrets are not stored here: set them with `npx wrangler secret put NAME`.
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "rankmelocal-studio",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2026-11-01",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+  "images": {
+    "binding": "IMAGES"
+  },
+  "observability": {
+    "enabled": true
+  },
+  "vars": { "BASE_URL": "https://studio.rankmelocal.co.uk" }
+}
